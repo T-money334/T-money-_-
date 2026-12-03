@@ -668,6 +668,7 @@ Julius Leber is now an advisor.
 
 # Nonfactional advisors
 
+
 @add_wirth
 title: Joseph Wirth
 subtitle: Joseph Wirth is a former member of the <span style="color: #000000;">Center</span>'s left wing and a former chancellor, known for his ardent <span style="color: #000000;">rep</span><span style="color: #DD0000;">ubl</span><span style="color: #FFCC00;">ican</span> convictions.
@@ -694,6 +695,15 @@ tags: nonfactional_advisor
 
 Fritz Baade is now an advisor.
 
+@add_MrKnorr
+title: Mr.Knorr
+subtitle: Math teachher
+is-card: true
+card-image: img/portraits/Mr.Knorr.jpg
+view-if: MrKnorr_advisor = 0 and n_advisors < 3
+on-arrival: MrKnorr_advisor = 1; n_advisors += 1
+go-to: advisor_menu
+tags: nonfactional_advisor
 
 @add_hirschfeld
 title: Magnus Hirschfeld
