@@ -2,7 +2,7 @@ title: Mr.Knorr
 is-pinned-card: true
 tags: advisor
 card-image: img/portraits/Mr.Knorr.jpg
-view-if: Mr.Knorr_advisor = 1
+view-if: mrknorr_advisor = 1
 new-page: true 
 
 = Mr.knorr
